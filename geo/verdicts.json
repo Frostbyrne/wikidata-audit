@@ -1,0 +1,212 @@
+{
+ "Q12166279": {
+  "verdict": "wikidata_wrong",
+  "note": "pl-wiki article coords and OSM both at GeoNames point (Olt County, RO); WD point is on the Iran–Iraq border, 2,376 km away",
+  "qs": true
+ },
+ "Q7944470": {
+  "verdict": "geonames_link_wrong",
+  "note": "WD coordinate is right: item is Våge in Austevoll (description, enwiki 'Våge, Austevoll', OSM hamlet Våge/Austevoll 0.1 km from WD). Its P1566 points to Våge in Tysnes (OSM 0.0 km from GN). Fix = P1566, not P625",
+  "qs": true
+ },
+ "Q31484495": {
+  "verdict": "geonames_wrong",
+  "note": "OSM 'Banocboc, Vinzons, Camarines Norte' 0.1 km from WD; GeoNames point 42 km off. WD point lies on an island missing from the 10m polygon",
+  "qs": true
+ },
+ "Q1709695": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.5 km from GN; OSM hit 0.3 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q2597901": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 1.9 km from GN; OSM hit 0.8 km from GN [digit_typo]",
+  "qs": true
+ },
+ "Q651802": {
+  "verdict": "geonames_wrong",
+  "note": "enwiki and OSM both at WD point (Landes, -1.24); GeoNames longitude -0.23 is the digit error",
+  "qs": true
+ },
+ "Q1262380": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.5 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q255780": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 1.0 km from GN; OSM hit 1.0 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q589108": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.5 km from GN; OSM hit 0.1 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q15528101": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 2.3 km from GN; OSM hit 0.2 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q490694": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 2.5 km from GN; OSM hit 1.2 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q132295": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM village Tarbha, Subarnapur 0.1 km from GN (targeted query 'Tarbha, Odisha'); Wikipedia coords equal WD (likely copied from/to WD; not independent) [dms_as_decimal]",
+  "qs": true
+ },
+ "Q1404813": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.1 km from GN; OSM hit 0.2 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q2631025": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.1 km from GN; OSM hit 0.9 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q1387263": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 2.2 km from GN; OSM hit 0.0 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q1654133": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM town Georai, Beed 0.1 km from GN (targeted query 'Georai, Maharashtra'); Wikipedia coords equal WD (likely copied from/to WD; not independent) [dms_as_decimal]",
+  "qs": true
+ },
+ "Q4110938": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 0.4 km from GN; Wikipedia coords equal WD (likely copied from/to WD; not independent) [dms_as_decimal]",
+  "qs": true
+ },
+ "Q7649389": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 0.8 km from GN; Wikipedia coords equal WD (likely copied from/to WD; not independent) [digit_typo]",
+  "qs": true
+ },
+ "Q738998": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.4 km from GN; OSM hit 0.3 km from GN [digit_typo]",
+  "qs": true
+ },
+ "Q2243995": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM town Kulithalai, Karur 1.0 km from GN (targeted query); Wikipedia coords equal WD (likely copied from/to WD; not independent) [dms_as_decimal]",
+  "qs": true
+ },
+ "Q2316852": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 1.1 km from GN; OSM hit 0.5 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q2718772": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 0.1 km from GN; Wikipedia coords equal WD (likely copied from/to WD; not independent) [dms_as_decimal]",
+  "qs": true
+ },
+ "Q1056758": {
+  "verdict": "wikidata_wrong",
+  "note": "ruwiki coords 0.3 km from GN [swapped]",
+  "qs": true
+ },
+ "Q401068": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.2 km from GN; OSM hit 0.3 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q2234110": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 5.9 km from GN; OSM hit 3.7 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q2718760": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 2.6 km from GN; Wikipedia coords equal WD (likely copied from/to WD; not independent) [dms_as_decimal]",
+  "qs": true
+ },
+ "Q4133068": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.0 km from GN; OSM hit 0.1 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q2724780": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM village Vansda, Navsari 0.3 km from GN (targeted query); Wikipedia coords equal WD (likely copied from/to WD; not independent) [dms_as_decimal]",
+  "qs": true
+ },
+ "Q7243486": {
+  "verdict": "geonames_wrong",
+  "note": "enwiki and OSM both at WD point (Entre Ríos, -58.42); GeoNames -68.42 is wrong (or the GeoNames record is another Primero de Mayo)",
+  "qs": true
+ },
+ "Q984201": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 1.6 km from GN; OSM hit 0.1 km from GN [sign_flip_lat]",
+  "qs": true
+ },
+ "Q5266882": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 1.2 km from GN; OSM hit 0.0 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q2584775": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.1 km from GN; OSM hit 0.1 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q4166381": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.7 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q1916677": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.2 km from GN; OSM hit 0.2 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q7380611": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 0.1 km from GN; Wikipedia coords equal WD (likely copied from/to WD; not independent) [dms_as_decimal]",
+  "qs": true
+ },
+ "Q8048117": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.3 km from GN; OSM hit 0.2 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q16896487": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 1.3 km from GN; Wikipedia coords equal WD (likely copied from/to WD; not independent) [dms_as_decimal]",
+  "qs": true
+ },
+ "Q3413072": {
+  "verdict": "wikidata_wrong",
+  "note": "enwiki coords 0.8 km from GN [dms_as_decimal]",
+  "qs": true
+ },
+ "Q33424667": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 0.1 km from GN; Wikipedia coords equal WD (likely copied from/to WD; not independent) [digit_typo]",
+  "qs": true
+ },
+ "Q6095019": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 5.9 km from GN; Wikipedia coords equal WD (likely copied from/to WD; not independent) [digit_typo]",
+  "qs": true
+ },
+ "Q37955305": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 0.1 km from GN; Wikipedia coords equal WD (likely copied from/to WD; not independent) [digit_typo]",
+  "qs": true
+ },
+ "Q137499295": {
+  "verdict": "wikidata_wrong",
+  "note": "OSM hit 0.2 km from GN; OSM Tembilahan town 0.2 km from GN; Tembilahan is south of the equator. Port item should not carry the town's P1566; fix by hand (lat -0.3296598), excluded from QS [sign_flip_lat]",
+  "qs": false
+ }
+}

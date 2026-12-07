@@ -1,0 +1,4043 @@
+[
+ {
+  "case": {
+   "qid": "Q12166279",
+   "geonameid": "677859",
+   "label": "Frunzaru",
+   "gn_name": "Frunzaru",
+   "name_sim": 1.0,
+   "wd_lat": 32.683333333,
+   "wd_lon": 47.85,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q12166279-35dc741c-3bcc-4c0f-93da-606a2dca1932",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     32.683333333,
+     47.85,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 44.04229,
+   "gn_lon": 24.59147,
+   "gn_fcode": "PPL",
+   "gn_pop": 763,
+   "dist_km": 2376.3,
+   "cls": "other",
+   "subclass": null,
+   "fix": null,
+   "wd_p17": [
+    "RO"
+   ],
+   "gn_cc": "RO",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 2072.3,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": true,
+   "gn_inside_p17": true,
+   "high_confidence": true,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 8,
+   "enwiki": null
+  },
+  "evidence": {
+   "qid": "Q12166279",
+   "current_p625": [
+    [
+     32.68333333333333,
+     47.85,
+     0.0002777777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "pl",
+    "title": "Frunzaru",
+    "lat": 44.042222,
+    "lon": 24.591389
+   },
+   "nominatim": [
+    {
+     "name": "Frunzaru, Sprâncenata, Olt, 237427, România",
+     "lat": 44.0422851,
+     "lon": 24.5914722,
+     "type": "village"
+    },
+    {
+     "name": "Frunzaru, Niculițel, Tulcea, România",
+     "lat": 45.1739179,
+     "lon": 28.5332192,
+     "type": "peak"
+    }
+   ],
+   "wiki_d": [
+    [
+     2376.3,
+     0.0
+    ]
+   ],
+   "nom_d": [
+    [
+     2376.3,
+     0.0
+    ],
+    [
+     2162.8,
+     336.4
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q7944470",
+   "geonameid": "3133027",
+   "label": "Våge",
+   "gn_name": "Våge",
+   "name_sim": 1.0,
+   "wd_lat": 59.9853,
+   "wd_lon": 5.07917,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q7944470-D00CB30D-7F83-4AFB-8E61-446E101DE640",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     59.9853,
+     5.07917,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 60.04349,
+   "gn_lon": 5.52274,
+   "gn_fcode": "PPL",
+   "gn_pop": 513,
+   "dist_km": 25.5,
+   "cls": "other",
+   "subclass": null,
+   "fix": null,
+   "wd_p17": [
+    "NO"
+   ],
+   "gn_cc": "NO",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 8.6,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": true,
+   "gn_inside_p17": true,
+   "high_confidence": true,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 6,
+   "enwiki": "https://en.wikipedia.org/wiki/V%C3%A5ge,_Austevoll"
+  },
+  "evidence": {
+   "qid": "Q7944470",
+   "current_p625": [
+    [
+     59.9853,
+     5.07917,
+     0.17958325937488,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Våge, Austevoll",
+    "lat": 59.9854,
+    "lon": 5.07918
+   },
+   "nominatim": [
+    {
+     "name": "Våge, Bømlo, Vestland, 5437, Norge",
+     "lat": 59.7214349,
+     "lon": 5.2254333,
+     "type": "village"
+    },
+    {
+     "name": "Våge, Sveio, Vestland, Norge",
+     "lat": 59.5413251,
+     "lon": 5.4490556,
+     "type": "village"
+    },
+    {
+     "name": "Våge, Tysnes, Vestland, 5680, Norge",
+     "lat": 60.043495,
+     "lon": 5.5227811,
+     "type": "village"
+    },
+    {
+     "name": "Våge, Karmøy, Rogaland, 4262, Norge",
+     "lat": 59.3422679,
+     "lon": 5.2753883,
+     "type": "village"
+    },
+    {
+     "name": "Våge, Kvinnherad, Vestland, 5636, Norge",
+     "lat": 60.0985849,
+     "lon": 5.9787913,
+     "type": "hamlet"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     25.5
+    ]
+   ],
+   "nom_d": [
+    [
+     30.5,
+     39.5
+    ],
+    [
+     53.5,
+     56.0
+    ],
+    [
+     25.5,
+     0.0
+    ],
+    [
+     72.3,
+     79.2
+    ],
+    [
+     51.5,
+     26.0
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q31484495",
+   "geonameid": "1727115",
+   "label": "Banocboc",
+   "gn_name": "Banocboc",
+   "name_sim": 1.0,
+   "wd_lat": 14.412,
+   "wd_lon": 122.954,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q31484495-BDCABB3C-DA35-4069-A2A8-19EE854D7BFF",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     14.412,
+     122.954,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 14.3,
+   "gn_lon": 122.58333,
+   "gn_fcode": "PPL",
+   "gn_pop": 3963,
+   "dist_km": 41.8,
+   "cls": "other",
+   "subclass": null,
+   "fix": null,
+   "wd_p17": [
+    "PH"
+   ],
+   "gn_cc": "PH",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 18.4,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": true,
+   "gn_inside_p17": true,
+   "high_confidence": true,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 0,
+   "enwiki": null
+  },
+  "evidence": {
+   "qid": "Q31484495",
+   "current_p625": [
+    [
+     14.412,
+     122.954,
+     0.001,
+     "normal"
+    ]
+   ],
+   "wiki": null,
+   "nominatim": [
+    {
+     "name": "Banocboc, Camarines Norte, Bicol Region, Philippines",
+     "lat": 14.4122547,
+     "lon": 122.9535784,
+     "type": "village"
+    }
+   ],
+   "wiki_d": [],
+   "nom_d": [
+    [
+     0.1,
+     41.8
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q1709695",
+   "geonameid": "1270216",
+   "label": "Hathras",
+   "gn_name": "Hāthras",
+   "name_sim": 1.0,
+   "wd_lat": 27.36,
+   "wd_lon": 78.03,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q1709695-FEF0EB22-B51C-4179-A6BA-422338B1327B",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     27.36,
+     78.03,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 27.59551,
+   "gn_lon": 78.05201,
+   "gn_fcode": "PPL",
+   "gn_pop": 126882,
+   "dist_km": 26.3,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    27.6,
+    78.03
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 39,
+   "enwiki": "https://en.wikipedia.org/wiki/Hathras"
+  },
+  "evidence": {
+   "qid": "Q1709695",
+   "current_p625": [
+    [
+     27.36,
+     78.03,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Hathras",
+    "lat": 27.6,
+    "lon": 78.05
+   },
+   "nominatim": [
+    {
+     "name": "Hathras, Uttar Pradesh, India",
+     "lat": 27.5724324,
+     "lon": 78.1116209,
+     "type": "state_district"
+    },
+    {
+     "name": "Hathras, Uttar Pradesh, 204101, India",
+     "lat": 27.5975888,
+     "lon": 78.0545477,
+     "type": "city"
+    },
+    {
+     "name": "Hathras, Uttar Pradesh, India",
+     "lat": 27.5695309,
+     "lon": 78.0680598,
+     "type": "county"
+    }
+   ],
+   "wiki_d": [
+    [
+     26.8,
+     0.5
+    ]
+   ],
+   "nom_d": [
+    [
+     25.0,
+     6.4
+    ],
+    [
+     26.5,
+     0.3
+    ],
+    [
+     23.6,
+     3.3
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q2597901",
+   "geonameid": "1267486",
+   "label": "Kathua",
+   "gn_name": "Kathua",
+   "name_sim": 1.0,
+   "wd_lat": 33.37,
+   "wd_lon": 75.52,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q2597901-C681898A-F718-4745-A8D5-1F4D2AC1C15A",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     33.37,
+     75.52,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 32.36941,
+   "gn_lon": 75.52539,
+   "gn_fcode": "PPL",
+   "gn_pop": 59866,
+   "dist_km": 111.3,
+   "cls": "digit_typo",
+   "subclass": null,
+   "fix": [
+    32.37,
+    75.52
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 38,
+   "enwiki": "https://en.wikipedia.org/wiki/Kathua"
+  },
+  "evidence": {
+   "qid": "Q2597901",
+   "current_p625": [
+    [
+     33.37,
+     75.52,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Kathua",
+    "lat": 32.385,
+    "lon": 75.517
+   },
+   "nominatim": [
+    {
+     "name": "Kathua, Kathua district, Jammu and Kashmir, 184102, India",
+     "lat": 32.3765524,
+     "lon": 75.5243044,
+     "type": "city"
+    },
+    {
+     "name": "Kathua, Kathua district, Jammu and Kashmir, India",
+     "lat": 32.4288215,
+     "lon": 75.5628646,
+     "type": "county"
+    },
+    {
+     "name": "Kathua, Kathua district, Jammu and Kashmir, India",
+     "lat": 32.583333,
+     "lon": 75.5,
+     "type": "county"
+    }
+   ],
+   "wiki_d": [
+    [
+     109.5,
+     1.9
+    ]
+   ],
+   "nom_d": [
+    [
+     110.5,
+     0.8
+    ],
+    [
+     104.7,
+     7.5
+    ],
+    [
+     87.5,
+     23.9
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q651802",
+   "geonameid": "2980430",
+   "label": "Sainte-Marie-de-Gosse",
+   "gn_name": "Sainte-Marie-de-Gosse",
+   "name_sim": 1.0,
+   "wd_lat": 43.556666666,
+   "wd_lon": -1.238055555,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q651802-B7F23F8D-D490-4582-99A5-8BD874D13A09",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     43.556666666,
+     -1.238055555,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 43.55,
+   "gn_lon": -0.23333,
+   "gn_fcode": "PPL",
+   "gn_pop": 1016,
+   "dist_km": 81.0,
+   "cls": "digit_typo",
+   "subclass": null,
+   "fix": [
+    43.556667,
+    -0.238056
+   ],
+   "wd_p17": [
+    "FR"
+   ],
+   "gn_cc": "FR",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 38,
+   "enwiki": "https://en.wikipedia.org/wiki/Sainte-Marie-de-Gosse"
+  },
+  "evidence": {
+   "qid": "Q651802",
+   "current_p625": [
+    [
+     43.556666666667,
+     -1.2380555555556,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Sainte-Marie-de-Gosse",
+    "lat": 43.5575,
+    "lon": -1.2369
+   },
+   "nominatim": [
+    {
+     "name": "Sainte-Marie-de-Gosse, Dax, Landes, Nouvelle-Aquitaine, France métropolitaine, 40390, France",
+     "lat": 43.5582584,
+     "lon": -1.2369732,
+     "type": "village"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.1,
+     80.9
+    ]
+   ],
+   "nom_d": [
+    [
+     0.2,
+     80.9
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q1262380",
+   "geonameid": "1273687",
+   "label": "Dahod",
+   "gn_name": "Dohad",
+   "name_sim": 1.0,
+   "wd_lat": 22.52,
+   "wd_lon": 74.15,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q1262380-D60277BA-2ABD-4CAC-93A6-BC7258C67121",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     22.52,
+     74.15,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 22.83283,
+   "gn_lon": 74.25986,
+   "gn_fcode": "PPL",
+   "gn_pop": 118846,
+   "dist_km": 36.6,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    22.866667,
+    74.25
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 37,
+   "enwiki": "https://en.wikipedia.org/wiki/Dahod"
+  },
+  "evidence": {
+   "qid": "Q1262380",
+   "current_p625": [
+    [
+     22.52,
+     74.15,
+     0.01,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Dahod",
+    "lat": 22.83472222,
+    "lon": 74.25555556
+   },
+   "nominatim": [
+    {
+     "name": "Dohad, Raghogarh Tahsil, Guna, Madhya Pradesh, India",
+     "lat": 24.5175816,
+     "lon": 77.2366335,
+     "type": "city_district"
+    },
+    {
+     "name": "Dohad, Kukshi Tahsil, Dhar, Madhya Pradesh, India",
+     "lat": 22.1433378,
+     "lon": 74.8888027,
+     "type": "city_district"
+    },
+    {
+     "name": "Dohad, Punasa Tahsil, Khandwa, Madhya Pradesh, India",
+     "lat": 22.0642329,
+     "lon": 76.5428115,
+     "type": "city_district"
+    },
+    {
+     "name": "Dohad, Bhikangaon Tahsil, Khargone, Madhya Pradesh, India",
+     "lat": 21.8043963,
+     "lon": 75.9375782,
+     "type": "city_district"
+    }
+   ],
+   "wiki_d": [
+    [
+     36.6,
+     0.5
+    ]
+   ],
+   "nom_d": [
+    [
+     385.2,
+     356.3
+    ],
+    [
+     86.8,
+     100.3
+    ],
+    [
+     251.3,
+     249.7
+    ],
+    [
+     200.5,
+     207.0
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q255780",
+   "geonameid": "7279754",
+   "label": "Singrauli",
+   "gn_name": "Singrauli",
+   "name_sim": 1.0,
+   "wd_lat": 24.11,
+   "wd_lon": 82.39,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q255780-7BC90B93-22E2-4074-B055-C4982649FCC5",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     24.11,
+     82.39,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 24.19973,
+   "gn_lon": 82.67535,
+   "gn_fcode": "PPL",
+   "gn_pop": 220257,
+   "dist_km": 30.6,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    24.183333,
+    82.65
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 33,
+   "enwiki": "https://en.wikipedia.org/wiki/Singrauli"
+  },
+  "evidence": {
+   "qid": "Q255780",
+   "current_p625": [
+    [
+     24.11,
+     82.39,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Singrauli",
+    "lat": 24.202,
+    "lon": 82.666
+   },
+   "nominatim": [
+    {
+     "name": "Singrauli, Madhya Pradesh, India",
+     "lat": 24.2431343,
+     "lon": 82.3827672,
+     "type": "state_district"
+    },
+    {
+     "name": "Singrauli, Singrauli Tahsil, Singrauli, Madhya Pradesh, 486889, India",
+     "lat": 24.1974432,
+     "lon": 82.6661453,
+     "type": "city"
+    }
+   ],
+   "wiki_d": [
+    [
+     29.8,
+     1.0
+    ]
+   ],
+   "nom_d": [
+    [
+     14.8,
+     30.1
+    ],
+    [
+     29.7,
+     1.0
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q589108",
+   "geonameid": "1278297",
+   "label": "Ashoknagar",
+   "gn_name": "Ashoknagar",
+   "name_sim": 1.0,
+   "wd_lat": 24.34,
+   "wd_lon": 77.43,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q589108-D29DCF07-3B44-4F35-94B0-3A46522DA496",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     24.34,
+     77.43,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 24.57578,
+   "gn_lon": 77.73123,
+   "gn_fcode": "PPL",
+   "gn_pop": 81828,
+   "dist_km": 40.2,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    24.566667,
+    77.716667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 32,
+   "enwiki": "https://en.wikipedia.org/wiki/Ashoknagar,_Madhya_Pradesh"
+  },
+  "evidence": {
+   "qid": "Q589108",
+   "current_p625": [
+    [
+     24.34,
+     77.43,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Ashoknagar, Madhya Pradesh",
+    "lat": 24.58,
+    "lon": 77.73
+   },
+   "nominatim": [
+    {
+     "name": "Ashoknagar, Madhya Pradesh, India",
+     "lat": 24.6186095,
+     "lon": 77.8786983,
+     "type": "state_district"
+    },
+    {
+     "name": "Ashoknagar, Ashoknagar Tahsil, Ashoknagar, Madhya Pradesh, 473331, India",
+     "lat": 24.576189,
+     "lon": 77.7302895,
+     "type": "town"
+    }
+   ],
+   "wiki_d": [
+    [
+     40.4,
+     0.5
+    ]
+   ],
+   "nom_d": [
+    [
+     55.0,
+     15.7
+    ],
+    [
+     40.2,
+     0.1
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q15528101",
+   "geonameid": "1263012",
+   "label": "Miryalaguda",
+   "gn_name": "Miryalaguda",
+   "name_sim": 1.0,
+   "wd_lat": 16.525,
+   "wd_lon": 79.354,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q15528101-4AF64B06-4BD9-4C24-B22A-6EA038FDC0C6",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     16.525,
+     79.354,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 16.8722,
+   "gn_lon": 79.56247,
+   "gn_fcode": "PPL",
+   "gn_pop": 104918,
+   "dist_km": 44.5,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    16.875,
+    79.59
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 26,
+   "enwiki": "https://en.wikipedia.org/wiki/Miryalaguda"
+  },
+  "evidence": {
+   "qid": "Q15528101",
+   "current_p625": [
+    [
+     16.525,
+     79.354,
+     0.093701814533998,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Miryalaguda",
+    "lat": 16.8667,
+    "lon": 79.5833
+   },
+   "nominatim": [
+    {
+     "name": "Miryalaguda, Miryalaguda mandal, Nalgonda, Telangana, 508207, India",
+     "lat": 16.8710119,
+     "lon": 79.5617353,
+     "type": "city"
+    },
+    {
+     "name": "Miryalaguda, NH167, Miryalaguda, Miryalaguda mandal, Nalgonda, Telangana, 508207, India",
+     "lat": 16.8601014,
+     "lon": 79.5339903,
+     "type": "railway"
+    }
+   ],
+   "wiki_d": [
+    [
+     45.2,
+     2.3
+    ]
+   ],
+   "nom_d": [
+    [
+     44.4,
+     0.2
+    ],
+    [
+     41.9,
+     3.3
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q490694",
+   "geonameid": "1278204",
+   "label": "Adirampattinam",
+   "gn_name": "Adirampattinam",
+   "name_sim": 1.0,
+   "wd_lat": 10.2,
+   "wd_lon": 79.24,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q490694-F967B273-FF79-43FF-9EE7-9B8833B61E0D",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     10.2,
+     79.24,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 10.34059,
+   "gn_lon": 79.37905,
+   "gn_fcode": "PPL",
+   "gn_pop": 31066,
+   "dist_km": 21.8,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    10.333333,
+    79.4
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 21,
+   "enwiki": "https://en.wikipedia.org/wiki/Adirampattinam"
+  },
+  "evidence": {
+   "qid": "Q490694",
+   "current_p625": [
+    [
+     10.2,
+     79.24,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Adirampattinam",
+    "lat": 10.35,
+    "lon": 79.4
+   },
+   "nominatim": [
+    {
+     "name": "Adirampattinam, East Coast Road, Adirampattinam, Pattukkottai, Thanjavur, Tamil Nadu, 614701, India",
+     "lat": 10.3319451,
+     "lon": 79.384877,
+     "type": "railway"
+    },
+    {
+     "name": "Adirampattinam, Pattukkottai, Thanjavur, Tamil Nadu, 614701, India",
+     "lat": 10.3392847,
+     "lon": 79.3856345,
+     "type": "town"
+    }
+   ],
+   "wiki_d": [
+    [
+     24.2,
+     2.5
+    ]
+   ],
+   "nom_d": [
+    [
+     21.6,
+     1.2
+    ],
+    [
+     22.2,
+     0.7
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q132295",
+   "geonameid": "1254925",
+   "label": "Tarbha",
+   "gn_name": "Tarabha",
+   "name_sim": 1.0,
+   "wd_lat": 20.43,
+   "wd_lon": 83.4,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q132295-3CE0B60B-73D6-464A-B58F-13517D8A1968",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     20.43,
+     83.4,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 20.73252,
+   "gn_lon": 83.67443,
+   "gn_fcode": "PPL",
+   "gn_pop": 8334,
+   "dist_km": 44.1,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    20.716667,
+    83.666667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 20,
+   "enwiki": "https://en.wikipedia.org/wiki/Tarbha"
+  },
+  "evidence": {
+   "qid": "Q132295",
+   "current_p625": [
+    [
+     20.43,
+     83.4,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Tarbha",
+    "lat": 20.43,
+    "lon": 83.4
+   },
+   "nominatim": [
+    {
+     "name": "Turbhe Railway Flyover, Sanpada, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400705, India",
+     "lat": 19.0665554,
+     "lon": 73.0186897,
+     "type": "motorway"
+    },
+    {
+     "name": "Turbhe Railway Flyover, Sanpada, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400705, India",
+     "lat": 19.0652339,
+     "lon": 73.0189674,
+     "type": "construction"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     44.1
+    ]
+   ],
+   "nom_d": [
+    [
+     1096.8,
+     1129.2
+    ],
+    [
+     1096.8,
+     1129.2
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q1404813",
+   "geonameid": "1064980",
+   "label": "Fenoarivo Atsinanana",
+   "gn_name": "Fenoarivo Atsinanana",
+   "name_sim": 1.0,
+   "wd_lat": -17.22,
+   "wd_lon": 49.25,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q1404813-38344146-86DB-493B-BE2B-638F9A94282C",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     -17.22,
+     49.25,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": -17.38095,
+   "gn_lon": 49.40826,
+   "gn_fcode": "PPLA",
+   "gn_pop": 44199,
+   "dist_km": 24.5,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    -17.366667,
+    49.416667
+   ],
+   "wd_p17": [
+    "MG"
+   ],
+   "gn_cc": "MG",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 20,
+   "enwiki": "https://en.wikipedia.org/wiki/Fenoarivo_Atsinanana"
+  },
+  "evidence": {
+   "qid": "Q1404813",
+   "current_p625": [
+    [
+     -17.22,
+     49.25,
+     0.01,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Fenoarivo Atsinanana",
+    "lat": -17.38138889,
+    "lon": 49.40916667
+   },
+   "nominatim": [
+    {
+     "name": "Fenoarivo Atsinanana, Fénérive-Est, Analanjirofo, Province de Tamatave, 509, Madagasikara / Madagascar",
+     "lat": -17.382029,
+     "lon": 49.4099733,
+     "type": "town"
+    },
+    {
+     "name": "Fénérive-Est, Analanjirofo, Province de Tamatave, 509, Madagasikara / Madagascar",
+     "lat": -17.2498992,
+     "lon": 49.271412,
+     "type": "county"
+    }
+   ],
+   "wiki_d": [
+    [
+     24.6,
+     0.1
+    ]
+   ],
+   "nom_d": [
+    [
+     24.8,
+     0.2
+    ],
+    [
+     4.0,
+     20.6
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q2631025",
+   "geonameid": "1264071",
+   "label": "Malkapur",
+   "gn_name": "Malkāpur",
+   "name_sim": 1.0,
+   "wd_lat": 20.52,
+   "wd_lon": 76.12,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q2631025-696880B3-D2AB-4F6C-A879-0B9F57F4E21E",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     20.52,
+     76.12,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 20.88555,
+   "gn_lon": 76.19932,
+   "gn_fcode": "PPL",
+   "gn_pop": 67740,
+   "dist_km": 41.5,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    20.866667,
+    76.2
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 19,
+   "enwiki": "https://en.wikipedia.org/wiki/Malkapur,_Buldhana_district"
+  },
+  "evidence": {
+   "qid": "Q2631025",
+   "current_p625": [
+    [
+     20.52,
+     76.12,
+     0.0095917504964799,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Malkapur, Buldhana district",
+    "lat": 20.885,
+    "lon": 76.2
+   },
+   "nominatim": [
+    {
+     "name": "Malkapur, NH753A, Malkapur (M Cl), Malkapur, Buldhana, Maharashtra, 443100, India",
+     "lat": 20.891958,
+     "lon": 76.2040353,
+     "type": "railway"
+    },
+    {
+     "name": "Malkapur, Buldhana, Maharashtra, India",
+     "lat": 20.8931358,
+     "lon": 76.2057366,
+     "type": "county"
+    },
+    {
+     "name": "Malkapur, Amravati, Maharashtra, India",
+     "lat": 20.9104051,
+     "lon": 77.6926399,
+     "type": "city_district"
+    },
+    {
+     "name": "Malkapur (Ct), Akola, Maharashtra, 444004, India",
+     "lat": 20.6824286,
+     "lon": 77.0225595,
+     "type": "city_district"
+    },
+    {
+     "name": "Malkapur, Gogaon Tahsil, Khargone, Madhya Pradesh, India",
+     "lat": 21.8793018,
+     "lon": 75.7324376,
+     "type": "city_district"
+    }
+   ],
+   "wiki_d": [
+    [
+     41.4,
+     0.1
+    ]
+   ],
+   "nom_d": [
+    [
+     42.3,
+     0.9
+    ],
+    [
+     42.4,
+     1.1
+    ],
+    [
+     169.2,
+     155.2
+    ],
+    [
+     95.7,
+     88.5
+    ],
+    [
+     156.4,
+     120.6
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q1387263",
+   "geonameid": "1272277",
+   "label": "Dugda",
+   "gn_name": "Dugda",
+   "name_sim": 1.0,
+   "wd_lat": 23.45,
+   "wd_lon": 86.09,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q1387263-82F7308F-F7C5-4D9A-845A-75D6A6A1B0B1",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     23.45,
+     86.09,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 23.74516,
+   "gn_lon": 86.17175,
+   "gn_fcode": "PPL",
+   "gn_pop": 22740,
+   "dist_km": 33.9,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    23.75,
+    86.15
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 19,
+   "enwiki": "https://en.wikipedia.org/wiki/Dugda"
+  },
+  "evidence": {
+   "qid": "Q1387263",
+   "current_p625": [
+    [
+     23.45,
+     86.09,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Dugda",
+    "lat": 23.7558,
+    "lon": 86.1534
+   },
+   "nominatim": [
+    {
+     "name": "Dugda, Chandrapura, Bokaro, Jharkhand, 828404, India",
+     "lat": 23.7451553,
+     "lon": 86.1717474,
+     "type": "village"
+    },
+    {
+     "name": "Dugda, Palakurali, Jakholi, Rudraprayag, Uttarakhand, India",
+     "lat": 30.4041048,
+     "lon": 78.8388587,
+     "type": "hamlet"
+    },
+    {
+     "name": "Dugda, MDR052, Baghmara, Baghmara-Cum-Katras, Dhanbad, Jharkhand, 828310, India",
+     "lat": 23.758739,
+     "lon": 86.1615819,
+     "type": "railway"
+    }
+   ],
+   "wiki_d": [
+    [
+     34.6,
+     2.2
+    ]
+   ],
+   "nom_d": [
+    [
+     33.9,
+     0.0
+    ],
+    [
+     1055.2,
+     1036.4
+    ],
+    [
+     35.1,
+     1.8
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q1654133",
+   "geonameid": "1271413",
+   "label": "Gevrai",
+   "gn_name": "Gevrai",
+   "name_sim": 1.0,
+   "wd_lat": 19.16,
+   "wd_lon": 75.45,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q1654133-0573EEAD-068D-4A72-964F-1C66E8D689D9",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     19.16,
+     75.45,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 19.26372,
+   "gn_lon": 75.75007,
+   "gn_fcode": "PPL",
+   "gn_pop": 33562,
+   "dist_km": 33.6,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    19.266667,
+    75.75
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 18,
+   "enwiki": "https://en.wikipedia.org/wiki/Gevrai"
+  },
+  "evidence": {
+   "qid": "Q1654133",
+   "current_p625": [
+    [
+     19.16,
+     75.45,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Gevrai",
+    "lat": 19.16,
+    "lon": 75.45
+   },
+   "nominatim": [
+    {
+     "name": "Gevrai, Mantha, Jalna, Maharashtra, India",
+     "lat": 19.6281577,
+     "lon": 76.3786697,
+     "type": "village"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     33.6
+    ]
+   ],
+   "nom_d": [
+    [
+     110.4,
+     77.4
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q4110938",
+   "geonameid": "710949",
+   "label": "Viitivka",
+   "gn_name": "Viitivka",
+   "name_sim": 1.0,
+   "wd_lat": 48.228333333,
+   "wd_lon": 29.563055555,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q4110938-8EE77BB0-0495-498C-9915-69C3CDFCA824",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     48.228333333,
+     29.563055555,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 48.42257,
+   "gn_lon": 29.54497,
+   "gn_fcode": "PPL",
+   "gn_pop": 4434,
+   "dist_km": 21.6,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    48.380556,
+    29.563056
+   ],
+   "wd_p17": [
+    "UA"
+   ],
+   "gn_cc": "UA",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 17,
+   "enwiki": "https://en.wikipedia.org/wiki/Viitivka"
+  },
+  "evidence": {
+   "qid": "Q4110938",
+   "current_p625": [
+    [
+     48.228333333333,
+     29.563055555556,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "de",
+    "title": "Wijtiwka",
+    "lat": 48.22833333,
+    "lon": 29.56305556
+   },
+   "nominatim": [
+    {
+     "name": "Війтівка, Бершадська міська громада, Гайсинський район, Вінницька область, 24412, Україна",
+     "lat": 48.42533,
+     "lon": 29.54224,
+     "type": "village"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     21.6
+    ]
+   ],
+   "nom_d": [
+    [
+     22.0,
+     0.4
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q7649389",
+   "geonameid": "4788444",
+   "label": "Sussex",
+   "gn_name": "Sussex",
+   "name_sim": 1.0,
+   "wd_lat": 37.9153,
+   "wd_lon": -77.2792,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q7649389-23BC4E76-E75C-4AB3-BDE2-5D520A9A8030",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     37.9153,
+     -77.2792,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 36.91515,
+   "gn_lon": -77.27914,
+   "gn_fcode": "PPLA2",
+   "gn_pop": 256,
+   "dist_km": 111.2,
+   "cls": "digit_typo",
+   "subclass": null,
+   "fix": [
+    36.9153,
+    -77.2792
+   ],
+   "wd_p17": [
+    "US"
+   ],
+   "gn_cc": "US",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 16,
+   "enwiki": "https://en.wikipedia.org/wiki/Sussex,_Virginia"
+  },
+  "evidence": {
+   "qid": "Q7649389",
+   "current_p625": [
+    [
+     37.9153,
+     -77.2792,
+     0.0001,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Sussex, Virginia",
+    "lat": 37.91527778,
+    "lon": -77.27916667
+   },
+   "nominatim": [
+    {
+     "name": "Sussex County, Virginia, United States",
+     "lat": 36.9096897,
+     "lon": -77.2741121,
+     "type": "county"
+    },
+    {
+     "name": "Sussex County, New Jersey, United States",
+     "lat": 41.133372,
+     "lon": -74.6930393,
+     "type": "county"
+    },
+    {
+     "name": "Sussex County, Delaware, United States",
+     "lat": 38.6908097,
+     "lon": -75.3691421,
+     "type": "county"
+    },
+    {
+     "name": "Sussex, Waukesha County, Wisconsin, United States",
+     "lat": 43.1339001,
+     "lon": -88.2220372,
+     "type": "town"
+    },
+    {
+     "name": "Sussex, Sussex County, New Jersey, United States",
+     "lat": 41.2098177,
+     "lon": -74.6076614,
+     "type": "village"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     111.2
+    ]
+   ],
+   "nom_d": [
+    [
+     111.8,
+     0.8
+    ],
+    [
+     421.0,
+     519.5
+    ],
+    [
+     187.7,
+     259.1
+    ],
+    [
+     1090.5,
+     1158.7
+    ],
+    [
+     432.0,
+     530.3
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q738998",
+   "geonameid": "1266155",
+   "label": "Koppa",
+   "gn_name": "Koppa",
+   "name_sim": 1.0,
+   "wd_lat": 12.55,
+   "wd_lon": 75.35,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q738998-CB9004BB-A1B6-4390-967D-F791EB991291",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     12.55,
+     75.35,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 13.53044,
+   "gn_lon": 75.36329,
+   "gn_fcode": "PPL",
+   "gn_pop": 5124,
+   "dist_km": 109.0,
+   "cls": "digit_typo",
+   "subclass": null,
+   "fix": [
+    13.55,
+    75.35
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 16,
+   "enwiki": "https://en.wikipedia.org/wiki/Koppa,_India"
+  },
+  "evidence": {
+   "qid": "Q738998",
+   "current_p625": [
+    [
+     12.55,
+     75.35,
+     0.0166667,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Koppa, India",
+    "lat": 13.53,
+    "lon": 75.36
+   },
+   "nominatim": [
+    {
+     "name": "Koppa, Koppa taluk, Chikkamagaluru, Karnataka, India",
+     "lat": 13.533207,
+     "lon": 75.3633986,
+     "type": "town"
+    },
+    {
+     "name": "Koppa, Anekal, Bengaluru Urban, Karnataka, India",
+     "lat": 12.801983,
+     "lon": 77.6276493,
+     "type": "city_district"
+    },
+    {
+     "name": "Koppa, Gubbi taluk, Tumakuru, Karnataka, India",
+     "lat": 13.2473286,
+     "lon": 76.9152877,
+     "type": "village"
+    },
+    {
+     "name": "Koppa, Turuvekere taluk, Tumakuru, Karnataka, 572215, India",
+     "lat": 13.2083547,
+     "lon": 76.7200287,
+     "type": "village"
+    },
+    {
+     "name": "Koppa, Shirasi Taluk, Uttara Kannada, Karnataka, 581402, India",
+     "lat": 14.6653253,
+     "lon": 74.7876799,
+     "type": "village"
+    }
+   ],
+   "wiki_d": [
+    [
+     109.0,
+     0.4
+    ]
+   ],
+   "nom_d": [
+    [
+     109.3,
+     0.3
+    ],
+    [
+     248.7,
+     258.2
+    ],
+    [
+     186.5,
+     170.8
+    ],
+    [
+     165.6,
+     151.1
+    ],
+    [
+     242.9,
+     140.6
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q2243995",
+   "geonameid": "1265723",
+   "label": "Kulithalai",
+   "gn_name": "Kulittalai",
+   "name_sim": 0.9,
+   "wd_lat": 10.56,
+   "wd_lon": 78.25,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q2243995-729644BA-927F-4E93-8050-F0FC6D8CE981",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     10.56,
+     78.25,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 10.93487,
+   "gn_lon": 78.41251,
+   "gn_fcode": "PPL",
+   "gn_pop": 27910,
+   "dist_km": 45.3,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    10.933333,
+    78.416667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 16,
+   "enwiki": "https://en.wikipedia.org/wiki/Kulithalai"
+  },
+  "evidence": {
+   "qid": "Q2243995",
+   "current_p625": [
+    [
+     10.56,
+     78.25,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Kulithalai",
+    "lat": 10.56,
+    "lon": 78.25
+   },
+   "nominatim": [],
+   "wiki_d": [
+    [
+     0.0,
+     45.3
+    ]
+   ],
+   "nom_d": []
+  }
+ },
+ {
+  "case": {
+   "qid": "Q2316852",
+   "geonameid": "1268214",
+   "label": "Kampli",
+   "gn_name": "Kampli",
+   "name_sim": 1.0,
+   "wd_lat": 15.24,
+   "wd_lon": 76.37,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q2316852-20238276-16DC-472A-9B1C-19F61D700D1B",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     15.24,
+     76.37,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 15.40626,
+   "gn_lon": 76.60013,
+   "gn_fcode": "PPL",
+   "gn_pop": 39307,
+   "dist_km": 30.8,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    15.4,
+    76.616667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 16,
+   "enwiki": "https://en.wikipedia.org/wiki/Kampli"
+  },
+  "evidence": {
+   "qid": "Q2316852",
+   "current_p625": [
+    [
+     15.24,
+     76.37,
+     0.093105758439117,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Kampli",
+    "lat": 15.407,
+    "lon": 76.61
+   },
+   "nominatim": [
+    {
+     "name": "Kampli, Kampli taluk, Ballari, Karnataka, 583132, India",
+     "lat": 15.4061695,
+     "lon": 76.604451,
+     "type": "town"
+    },
+    {
+     "name": "Kampli, Koppala taluku, Koppal, Karnataka, 583226, India",
+     "lat": 15.2302289,
+     "lon": 75.9888689,
+     "type": "village"
+    },
+    {
+     "name": "Kampli taluk, Ballari, Karnataka, 583132, India",
+     "lat": 15.364891,
+     "lon": 76.6490757,
+     "type": "county"
+    }
+   ],
+   "wiki_d": [
+    [
+     31.7,
+     1.1
+    ]
+   ],
+   "nom_d": [
+    [
+     31.2,
+     0.5
+    ],
+    [
+     40.9,
+     68.4
+    ],
+    [
+     33.0,
+     7.0
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q2718772",
+   "geonameid": "1258930",
+   "label": "Rajakhera",
+   "gn_name": "Rājākhera",
+   "name_sim": 1.0,
+   "wd_lat": 26.54,
+   "wd_lon": 78.1,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q2718772-311D5388-8F49-4FE5-B8EC-98667EDF99BD",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     26.54,
+     78.1,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 26.89802,
+   "gn_lon": 78.171,
+   "gn_fcode": "PPL",
+   "gn_pop": 33666,
+   "dist_km": 40.4,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    26.9,
+    78.166667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 15,
+   "enwiki": "https://en.wikipedia.org/wiki/Rajakhera"
+  },
+  "evidence": {
+   "qid": "Q2718772",
+   "current_p625": [
+    [
+     26.54,
+     78.1,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Rajakhera",
+    "lat": 26.54,
+    "lon": 78.1
+   },
+   "nominatim": [
+    {
+     "name": "Rajakhera, Rajakhera Tehsil, Dhaulpur, Rajasthan, 328025, India",
+     "lat": 26.8971615,
+     "lon": 78.1711602,
+     "type": "town"
+    },
+    {
+     "name": "Rajakhera Tehsil, Dhaulpur, Rajasthan, 328025, India",
+     "lat": 26.8109741,
+     "lon": 78.0955448,
+     "type": "county"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     40.4
+    ]
+   ],
+   "nom_d": [
+    [
+     40.3,
+     0.1
+    ],
+    [
+     30.1,
+     12.2
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q1056758",
+   "geonameid": "582854",
+   "label": "Alexeyevka",
+   "gn_name": "Alekseyevka",
+   "name_sim": 0.857,
+   "wd_lat": 55.236321,
+   "wd_lon": 54.849221,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q1056758-F11B26E6-990A-45BD-9D40-6A01C9BD22E0",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     55.236321,
+     54.849221,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 54.85,
+   "gn_lon": 55.23333,
+   "gn_fcode": "PPL",
+   "gn_pop": 3966,
+   "dist_km": 49.4,
+   "cls": "swapped",
+   "subclass": null,
+   "fix": [
+    54.849221,
+    55.236321
+   ],
+   "wd_p17": [
+    "RU"
+   ],
+   "gn_cc": "RU",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 14,
+   "enwiki": "https://en.wikipedia.org/wiki/Alexeyevka,_Blagovarsky_District,_Republic_of_Bashkortostan"
+  },
+  "evidence": {
+   "qid": "Q1056758",
+   "current_p625": [
+    [
+     55.236321,
+     54.849221,
+     1e-06,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "ru",
+    "title": "Алексеевка (Благоварский район)",
+    "lat": 54.84917,
+    "lon": 55.22944
+   },
+   "nominatim": [
+    {
+     "name": "Алексеевка, Островский муниципальный округ, Псковская область, Северо-Западный федеральный округ, Россия",
+     "lat": 57.4451855,
+     "lon": 28.5743623,
+     "type": "hamlet"
+    },
+    {
+     "name": "Алексеевка, Алексеевский сельсовет, Глушковский район, Курская область, Центральный федеральный округ, Россия",
+     "lat": 51.3894244,
+     "lon": 34.3426222,
+     "type": "village"
+    },
+    {
+     "name": "Алексеевка, Богородский городской округ, Московская область, Центральный федеральный округ, Россия",
+     "lat": 55.7878627,
+     "lon": 38.3103981,
+     "type": "hamlet"
+    },
+    {
+     "name": "Алексеевка, Хвастовичский муниципальный округ, Калужская область, Центральный федеральный округ, 249382, Россия",
+     "lat": 53.4568874,
+     "lon": 34.8796191,
+     "type": "hamlet"
+    },
+    {
+     "name": "Алексеевка, Толмачёвский сельсовет, Новосибирский район, Новосибирская область, Сибирский федеральный округ, Россия",
+     "lat": 54.9343119,
+     "lon": 82.5847296,
+     "type": "village"
+    }
+   ],
+   "wiki_d": [
+    [
+     49.4,
+     0.3
+    ]
+   ],
+   "nom_d": [
+    [
+     1627.3,
+     1665.1
+    ],
+    [
+     1421.9,
+     1440.2
+    ],
+    [
+     1040.6,
+     1073.1
+    ],
+    [
+     1304.7,
+     1329.6
+    ],
+    [
+     1753.8,
+     1738.0
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q401068",
+   "geonameid": "2962376",
+   "label": "Mullagh",
+   "gn_name": "Mullagh",
+   "name_sim": 1.0,
+   "wd_lat": 53.48,
+   "wd_lon": -6.58,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q401068-8CF9F519-5D3B-4080-81EC-3A09B61339F6",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     53.48,
+     -6.58,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 53.81306,
+   "gn_lon": -6.95139,
+   "gn_fcode": "PPL",
+   "gn_pop": 1137,
+   "dist_km": 44.4,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    53.8,
+    -6.966667
+   ],
+   "wd_p17": [
+    "IE"
+   ],
+   "gn_cc": "IE",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 14,
+   "enwiki": "https://en.wikipedia.org/wiki/Mullagh,_County_Cavan"
+  },
+  "evidence": {
+   "qid": "Q401068",
+   "current_p625": [
+    [
+     53.48,
+     -6.58,
+     0.01,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Mullagh, County Cavan",
+    "lat": 53.8116,
+    "lon": -6.9487
+   },
+   "nominatim": [
+    {
+     "name": "Mullagh, The Municipal District of Ratoath, County Meath, Leinster, Éire / Ireland",
+     "lat": 53.4565244,
+     "lon": -6.6349467,
+     "type": "peak"
+    },
+    {
+     "name": "Mullagh, West Clare Municipal District, County Clare, Munster, Éire / Ireland",
+     "lat": 52.8004132,
+     "lon": -9.4148971,
+     "type": "village"
+    },
+    {
+     "name": "Mullagh, Ballyjamesduff Municipal District, County Cavan, Ulster, Éire / Ireland",
+     "lat": 53.811536,
+     "lon": -6.9485592,
+     "type": "village"
+    },
+    {
+     "name": "Mullagh, Belclare ED, Tuam Municipal District, County Galway, Connacht, Éire / Ireland",
+     "lat": 53.5390531,
+     "lon": -8.9071897,
+     "type": "locality"
+    },
+    {
+     "name": "Mullagh, Kilsallagh ED, Westport-Belmullet Municipal District, County Mayo, Connacht, Éire / Ireland",
+     "lat": 53.7481964,
+     "lon": -9.7407662,
+     "type": "locality"
+    }
+   ],
+   "wiki_d": [
+    [
+     44.2,
+     0.2
+    ]
+   ],
+   "nom_d": [
+    [
+     4.5,
+     44.8
+    ],
+    [
+     203.6,
+     198.7
+    ],
+    [
+     44.1,
+     0.3
+    ],
+    [
+     154.0,
+     132.4
+    ],
+    [
+     210.6,
+     183.4
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q2234110",
+   "geonameid": "1253482",
+   "label": "Vallabh Vidyanagar",
+   "gn_name": "Vallabh Vidyanagar",
+   "name_sim": 1.0,
+   "wd_lat": 22.33,
+   "wd_lon": 72.55,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q2234110-4B2161DB-5CDE-4F1C-8AB4-0A88AF94F228",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     22.33,
+     72.55,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 22.53333,
+   "gn_lon": 72.9,
+   "gn_fcode": "PPL",
+   "gn_pop": 32581,
+   "dist_km": 42.5,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    22.55,
+    72.916667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 14,
+   "enwiki": "https://en.wikipedia.org/wiki/Vallabh_Vidyanagar"
+  },
+  "evidence": {
+   "qid": "Q2234110",
+   "current_p625": [
+    [
+     22.33,
+     72.55,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Vallabh Vidyanagar",
+    "lat": 22.56,
+    "lon": 72.95
+   },
+   "nominatim": [
+    {
+     "name": "Vallabh Vidyanagar, Bakrol, Anand Rural Taluka, Anand, Gujarat, 388120, India",
+     "lat": 22.5516264,
+     "lon": 72.9300516,
+     "type": "suburb"
+    }
+   ],
+   "wiki_d": [
+    [
+     48.4,
+     5.9
+    ]
+   ],
+   "nom_d": [
+    [
+     46.2,
+     3.7
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q2718760",
+   "geonameid": "1260221",
+   "label": "Parbatsar",
+   "gn_name": "Parvatsar",
+   "name_sim": 1.0,
+   "wd_lat": 26.53,
+   "wd_lon": 74.46,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q2718760-6BEB95CE-72E0-4929-9DE6-A4CF0C9FDCD4",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     26.53,
+     74.46,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 26.88604,
+   "gn_lon": 74.76602,
+   "gn_fcode": "PPL",
+   "gn_pop": 15405,
+   "dist_km": 49.9,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    26.883333,
+    74.766667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 11,
+   "enwiki": "https://en.wikipedia.org/wiki/Parbatsar"
+  },
+  "evidence": {
+   "qid": "Q2718760",
+   "current_p625": [
+    [
+     26.53,
+     74.46,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Parbatsar",
+    "lat": 26.53,
+    "lon": 74.46
+   },
+   "nominatim": [
+    {
+     "name": "Parvatsar Mela, SH2D, Garwala Ki Dhani, Bidiyad, Parbatsar Tehsil, Didwana-Kuchaman, Rajasthan, 341542, India",
+     "lat": 26.9028121,
+     "lon": 74.74762,
+     "type": "railway"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     49.9
+    ]
+   ],
+   "nom_d": [
+    [
+     50.3,
+     2.6
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q4133068",
+   "geonameid": "1184205",
+   "label": "Awaran",
+   "gn_name": "Awaran",
+   "name_sim": 1.0,
+   "wd_lat": 26.27,
+   "wd_lon": 65.14,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q4133068-79B477CE-7241-4511-AC37-44325135AF29",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     26.27,
+     65.14,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 26.45677,
+   "gn_lon": 65.23144,
+   "gn_fcode": "PPLA2",
+   "gn_pop": 0,
+   "dist_km": 22.7,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    26.45,
+    65.233333
+   ],
+   "wd_p17": [
+    "PK"
+   ],
+   "gn_cc": "PK",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 11,
+   "enwiki": "https://en.wikipedia.org/wiki/Awaran"
+  },
+  "evidence": {
+   "qid": "Q4133068",
+   "current_p625": [
+    [
+     26.27,
+     65.14,
+     0.10017809217274,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Awaran",
+    "lat": 26.45701667,
+    "lon": 65.23147222
+   },
+   "nominatim": [
+    {
+     "name": "AWARAN, چمرنگ, تحصیل گڑھی کپورہ, ضلع مردان, مردان ڈویژن, خیبر پختونخوا, پاکستان",
+     "lat": 34.1993375,
+     "lon": 72.1530746,
+     "type": "unclassified"
+    },
+    {
+     "name": "آواران, تحصیل آواران, ضلع آواران, قلات ڈویژن, بلوچستان, پاکستان",
+     "lat": 26.4555,
+     "lon": 65.2312,
+     "type": "town"
+    },
+    {
+     "name": "ضلع آواران, قلات ڈویژن, بلوچستان, پاکستان",
+     "lat": 26.4643385,
+     "lon": 65.5995999,
+     "type": "county"
+    }
+   ],
+   "wiki_d": [
+    [
+     22.7,
+     0.0
+    ]
+   ],
+   "nom_d": [
+    [
+     1108.9,
+     1086.8
+    ],
+    [
+     22.5,
+     0.1
+    ],
+    [
+     50.6,
+     36.7
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q2724780",
+   "geonameid": "1253425",
+   "label": "Vansda",
+   "gn_name": "Vānsada",
+   "name_sim": 0.923,
+   "wd_lat": 20.45,
+   "wd_lon": 73.22,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q2724780-501ECCBB-C747-4283-9C0F-227F7E5A7AF1",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     20.45,
+     73.22,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 20.75817,
+   "gn_lon": 73.36389,
+   "gn_fcode": "PPL",
+   "gn_pop": 14072,
+   "dist_km": 37.4,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    20.75,
+    73.366667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 10,
+   "enwiki": "https://en.wikipedia.org/wiki/Vansda"
+  },
+  "evidence": {
+   "qid": "Q2724780",
+   "current_p625": [
+    [
+     20.45,
+     73.22,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Vansda",
+    "lat": 20.45,
+    "lon": 73.22
+   },
+   "nominatim": [],
+   "wiki_d": [
+    [
+     0.0,
+     37.4
+    ]
+   ],
+   "nom_d": []
+  }
+ },
+ {
+  "case": {
+   "qid": "Q7243486",
+   "geonameid": "3840276",
+   "label": "Primero de Mayo",
+   "gn_name": "Primero de Mayo",
+   "name_sim": 1.0,
+   "wd_lat": -32.2551786,
+   "wd_lon": -58.4227887,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q7243486-007336DD-0300-4B9E-A65F-A52656B4C19B",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     -32.2551786,
+     -58.4227887,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": -32.26667,
+   "gn_lon": -68.41667,
+   "gn_fcode": "PPL",
+   "gn_pop": 1000,
+   "dist_km": 939.4,
+   "cls": "digit_typo",
+   "subclass": null,
+   "fix": [
+    -32.255179,
+    -68.422789
+   ],
+   "wd_p17": [
+    "AR"
+   ],
+   "gn_cc": "AR",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 9,
+   "enwiki": "https://en.wikipedia.org/wiki/Primero_de_Mayo,_Entre_R%C3%ADos"
+  },
+  "evidence": {
+   "qid": "Q7243486",
+   "current_p625": [
+    [
+     -32.2551786,
+     -58.4227887,
+     1e-07,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Primero de Mayo, Entre Ríos",
+    "lat": -32.25722222,
+    "lon": -58.42277778
+   },
+   "nominatim": [
+    {
+     "name": "Primero de Mayo, Municipio de Primero de Mayo, Distrito Molino, Departamento Uruguay, Entre Ríos, E3263, Argentina",
+     "lat": -32.2555047,
+     "lon": -58.4231595,
+     "type": "village"
+    },
+    {
+     "name": "Primero de Mayo, Municipio de Campo Grande, Departamento Cainguás, Misiones, Argentina",
+     "lat": -27.1678262,
+     "lon": -55.0300743,
+     "type": "village"
+    },
+    {
+     "name": "Primero de Mayo, Córdoba, Municipio de Córdoba, Pedanía Capital, Departamento Capital, Córdoba, X5006, Argentina",
+     "lat": -31.4303269,
+     "lon": -64.1186188,
+     "type": "suburb"
+    },
+    {
+     "name": "Primero de Mayo, San Luis, Municipio de San Luis, Juan Martín de Pueyrredón, San Luis, Argentina",
+     "lat": -33.309361,
+     "lon": -66.3767547,
+     "type": "suburb"
+    },
+    {
+     "name": "Primero de Mayo, Bernal Oeste, Partido de Quilmes, Buenos Aires, Argentina",
+     "lat": -34.7185792,
+     "lon": -58.320076,
+     "type": "quarter"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.2,
+     939.4
+    ]
+   ],
+   "nom_d": [
+    [
+     0.1,
+     939.3
+    ],
+    [
+     653.6,
+     1410.2
+    ],
+    [
+     545.7,
+     416.5
+    ],
+    [
+     752.6,
+     223.2
+    ],
+    [
+     274.1,
+     974.7
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q984201",
+   "geonameid": "181135",
+   "label": "Rongai",
+   "gn_name": "Rongai",
+   "name_sim": 1.0,
+   "wd_lat": 0.16666667,
+   "wd_lon": 35.85,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q984201-9307A053-2B16-4157-BBB3-7C46C9F1634F",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     0.16666667,
+     35.85,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": -0.17344,
+   "gn_lon": 35.86313,
+   "gn_fcode": "PPL",
+   "gn_pop": 30471,
+   "dist_km": 37.8,
+   "cls": "sign_flip_lat",
+   "subclass": null,
+   "fix": [
+    -0.166667,
+    35.85
+   ],
+   "wd_p17": [
+    "KE"
+   ],
+   "gn_cc": "KE",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 8,
+   "enwiki": "https://en.wikipedia.org/wiki/Rongai"
+  },
+  "evidence": {
+   "qid": "Q984201",
+   "current_p625": [
+    [
+     0.16666667,
+     35.85,
+     0.016666666666667,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Rongai",
+    "lat": -0.16666667,
+    "lon": 35.85
+   },
+   "nominatim": [
+    {
+     "name": "Ongata Rongai, Kajiado North, Kajiado, 00511, Kenya",
+     "lat": -1.395968,
+     "lon": 36.7520106,
+     "type": "town"
+    },
+    {
+     "name": "Rongai, Nakuru, Kenya",
+     "lat": -0.0628353,
+     "lon": 36.028548,
+     "type": "county"
+    },
+    {
+     "name": "Rongai, Visoi ward, Rongai, Nakuru, Kenya",
+     "lat": -0.1736647,
+     "lon": 35.8620545,
+     "type": "town"
+    },
+    {
+     "name": "Rongai, Lomolo, Soin ward, Rongai, Nakuru, Kenya",
+     "lat": -0.0067686,
+     "lon": 35.9942971,
+     "type": "river"
+    },
+    {
+     "name": "Rongai, Lower Kampi Ya Moto, Visoi ward, Rongai, Nakuru, Kenya",
+     "lat": -0.1321327,
+     "lon": 35.9233518,
+     "type": "river"
+    }
+   ],
+   "wiki_d": [
+    [
+     37.1,
+     1.6
+    ]
+   ],
+   "nom_d": [
+    [
+     200.6,
+     168.1
+    ],
+    [
+     32.3,
+     22.1
+    ],
+    [
+     37.9,
+     0.1
+    ],
+    [
+     25.1,
+     23.6
+    ],
+    [
+     34.2,
+     8.1
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q5266882",
+   "geonameid": "1277322",
+   "label": "Bangaon",
+   "gn_name": "Bangaon",
+   "name_sim": 1.0,
+   "wd_lat": 25.52,
+   "wd_lon": 86.31,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q5266882-61043AEF-12A2-47D8-8CCA-3FEC7451FA5D",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     25.52,
+     86.31,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 25.86728,
+   "gn_lon": 86.51152,
+   "gn_fcode": "PPL",
+   "gn_pop": 60000,
+   "dist_km": 43.6,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    25.866667,
+    86.516667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 6,
+   "enwiki": "https://en.wikipedia.org/wiki/Bangaon,_Bihar"
+  },
+  "evidence": {
+   "qid": "Q5266882",
+   "current_p625": [
+    [
+     25.52,
+     86.31,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Bangaon, Bihar",
+    "lat": 25.866,
+    "lon": 86.5
+   },
+   "nominatim": [
+    {
+     "name": "Bangaon, Bongaon, North 24 Parganas, West Bengal, 743235, India",
+     "lat": 23.0434655,
+     "lon": 88.8317765,
+     "type": "city"
+    },
+    {
+     "name": "Bangaon, Kahara, Saharsa, Bihar, 852212, India",
+     "lat": 25.8671186,
+     "lon": 86.5113837,
+     "type": "village"
+    },
+    {
+     "name": "Bangaon, Chhindwara Tahsil, Chhindwara, Madhya Pradesh, India",
+     "lat": 22.1170033,
+     "lon": 79.0298387,
+     "type": "city_district"
+    },
+    {
+     "name": "Bangaon, Pandhurna Tahsil, Pandhurna, Madhya Pradesh, India",
+     "lat": 21.5736581,
+     "lon": 78.4475445,
+     "type": "city_district"
+    },
+    {
+     "name": "Bangaon, Patera Tahsil, Damoh, Madhya Pradesh, India",
+     "lat": 24.0049134,
+     "lon": 79.5172705,
+     "type": "city_district"
+    }
+   ],
+   "wiki_d": [
+    [
+     42.9,
+     1.2
+    ]
+   ],
+   "nom_d": [
+    [
+     375.7,
+     392.1
+    ],
+    [
+     43.6,
+     0.0
+    ],
+    [
+     831.4,
+     866.7
+    ],
+    [
+     913.4,
+     949.3
+    ],
+    [
+     706.2,
+     734.9
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q2584775",
+   "geonameid": "6183238",
+   "label": "Winnipegosis",
+   "gn_name": "Winnipegosis",
+   "name_sim": 1.0,
+   "wd_lat": 51.37,
+   "wd_lon": -99.56,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q2584775-9C0E3D12-584D-48F9-9A88-EC363DD89C2B",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     51.37,
+     -99.56,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 51.64861,
+   "gn_lon": -99.92664,
+   "gn_fcode": "PPL",
+   "gn_pop": 945,
+   "dist_km": 40.0,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    51.616667,
+    -99.933333
+   ],
+   "wd_p17": [
+    "CA"
+   ],
+   "gn_cc": "CA",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 6,
+   "enwiki": "https://en.wikipedia.org/wiki/Winnipegosis"
+  },
+  "evidence": {
+   "qid": "Q2584775",
+   "current_p625": [
+    [
+     51.37,
+     -99.56,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Winnipegosis",
+    "lat": 51.64861111,
+    "lon": -99.92583333
+   },
+   "nominatim": [
+    {
+     "name": "Winnipegosis, Rural Municipality of Mossey River, Manitoba, Canada",
+     "lat": 51.6479408,
+     "lon": -99.9272871,
+     "type": "village"
+    },
+    {
+     "name": "Lake Winnipegosis, Manitoba, Canada",
+     "lat": 52.3760384,
+     "lon": -100.0466641,
+     "type": "lake"
+    }
+   ],
+   "wiki_d": [
+    [
+     40.0,
+     0.1
+    ]
+   ],
+   "nom_d": [
+    [
+     40.0,
+     0.1
+    ],
+    [
+     116.7,
+     81.3
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q4166381",
+   "geonameid": "565284",
+   "label": "Donskoye, Tambov Oblast",
+   "gn_name": "Donskoye",
+   "name_sim": 0.571,
+   "wd_lat": 52.46,
+   "wd_lon": 41.29,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q4166381-5CBCAF6B-B673-4664-824E-E33F1C21D771",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     52.46,
+     41.29,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 52.77495,
+   "gn_lon": 41.47759,
+   "gn_fcode": "PPL",
+   "gn_pop": 4305,
+   "dist_km": 37.2,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    52.766667,
+    41.483333
+   ],
+   "wd_p17": [
+    "RU"
+   ],
+   "gn_cc": "RU",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": true,
+   "sitelinks": 6,
+   "enwiki": "https://en.wikipedia.org/wiki/Donskoye,_Tambov_Oblast"
+  },
+  "evidence": {
+   "qid": "Q4166381",
+   "current_p625": [
+    [
+     52.46,
+     41.29,
+     1e-05,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Donskoye, Tambov Oblast",
+    "lat": 52.77583333,
+    "lon": 41.48833333
+   },
+   "nominatim": [
+    {
+     "name": "Донское, Задонский муниципальный округ, Липецкая область, Центральный федеральный округ, 399240, Россия",
+     "lat": 52.615471,
+     "lon": 38.975815,
+     "type": "village"
+    },
+    {
+     "name": "Донское, Труновский муниципальный округ, Ставропольский край, Северо-Кавказский федеральный округ, 356170, Россия",
+     "lat": 45.4548156,
+     "lon": 41.9756382,
+     "type": "town"
+    },
+    {
+     "name": "Донское, Светлогорский городской округ, Калининградская область, Северо-Западный федеральный округ, 238570, Россия",
+     "lat": 54.9364933,
+     "lon": 19.9707399,
+     "type": "village"
+    }
+   ],
+   "wiki_d": [
+    [
+     37.6,
+     0.7
+    ]
+   ],
+   "nom_d": [
+    [
+     157.5,
+     169.5
+    ],
+    [
+     780.5,
+     814.8
+    ],
+    [
+     1424.4,
+     1425.0
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q1916677",
+   "geonameid": "6117705",
+   "label": "Raymore",
+   "gn_name": "Raymore",
+   "name_sim": 1.0,
+   "wd_lat": 51.242,
+   "wd_lon": -104.314,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q1916677-AF0F07A2-1742-4486-9BA8-AA65E253C01E",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     51.242,
+     -104.314,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 51.40999,
+   "gn_lon": -104.52689,
+   "gn_fcode": "PPL",
+   "gn_pop": 507,
+   "dist_km": 23.8,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    51.403333,
+    -104.523333
+   ],
+   "wd_p17": [
+    "CA"
+   ],
+   "gn_cc": "CA",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 6,
+   "enwiki": "https://en.wikipedia.org/wiki/Raymore,_Saskatchewan"
+  },
+  "evidence": {
+   "qid": "Q1916677",
+   "current_p625": [
+    [
+     51.242,
+     -104.314,
+     null,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Raymore, Saskatchewan",
+    "lat": 51.40805556,
+    "lon": -104.52833333
+   },
+   "nominatim": [
+    {
+     "name": "Raymore, Saskatchewan, S0A 3J0, Canada",
+     "lat": 51.4096252,
+     "lon": -104.5292377,
+     "type": "town"
+    }
+   ],
+   "wiki_d": [
+    [
+     23.7,
+     0.2
+    ]
+   ],
+   "nom_d": [
+    [
+     23.9,
+     0.2
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q7380611",
+   "geonameid": "1257938",
+   "label": "Rurka Kalan",
+   "gn_name": "Rurka Kalān",
+   "name_sim": 1.0,
+   "wd_lat": 31.07,
+   "wd_lon": 75.41,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q7380611-10E7D5F8-1E05-4C43-B200-0742D610F985",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     31.07,
+     75.41,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 31.12277,
+   "gn_lon": 75.6996,
+   "gn_fcode": "PPL",
+   "gn_pop": 7467,
+   "dist_km": 28.2,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    31.116667,
+    75.683333
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 5,
+   "enwiki": "https://en.wikipedia.org/wiki/Rurka_Kalan"
+  },
+  "evidence": {
+   "qid": "Q7380611",
+   "current_p625": [
+    [
+     31.07,
+     75.41,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Rurka Kalan",
+    "lat": 31.07,
+    "lon": 75.41
+   },
+   "nominatim": [
+    {
+     "name": "Rurka Kalan, Phillaur Tahsil, Jalandhar, Punjab, 144031, India",
+     "lat": 31.1236072,
+     "lon": 75.6991052,
+     "type": "village"
+    },
+    {
+     "name": "Rurka Kalan, Phillaur Tahsil, Jalandhar, Punjab, 144031, India",
+     "lat": 31.1226336,
+     "lon": 75.7006162,
+     "type": "residential"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     28.2
+    ]
+   ],
+   "nom_d": [
+    [
+     28.2,
+     0.1
+    ],
+    [
+     28.3,
+     0.1
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q8048117",
+   "geonameid": "8593721",
+   "label": "Yamuna Vihar",
+   "gn_name": "Yamuna Vihar",
+   "name_sim": 1.0,
+   "wd_lat": 28.41,
+   "wd_lon": 77.16,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q8048117-CA9DEA78-DC28-40B5-966C-304A7A60DA77",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     28.41,
+     77.16,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 28.69876,
+   "gn_lon": 77.27371,
+   "gn_fcode": "PPL",
+   "gn_pop": 10000,
+   "dist_km": 34.0,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    28.683333,
+    77.266667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 3,
+   "enwiki": "https://en.wikipedia.org/wiki/Yamuna_Vihar"
+  },
+  "evidence": {
+   "qid": "Q8048117",
+   "current_p625": [
+    [
+     28.41,
+     77.16,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Yamuna Vihar",
+    "lat": 28.7009,
+    "lon": 77.2721
+   },
+   "nominatim": [
+    {
+     "name": "Yamuna Vihar, Shahdara North, Delhi, North East Delhi, Delhi, 110053, India",
+     "lat": 28.700372,
+     "lon": 77.2727728,
+     "type": "suburb"
+    }
+   ],
+   "wiki_d": [
+    [
+     34.1,
+     0.3
+    ]
+   ],
+   "nom_d": [
+    [
+     34.1,
+     0.2
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q16896487",
+   "geonameid": "1430637",
+   "label": "Hamre, Jammu and Kashmir",
+   "gn_name": "Hāmre",
+   "name_sim": 0.4,
+   "wd_lat": 34.13,
+   "wd_lon": 74.31,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q16896487-10949784-85CA-4FAF-8B31-FEAA05F8FD42",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     34.13,
+     74.31,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 34.2107,
+   "gn_lon": 74.51101,
+   "gn_fcode": "PPL",
+   "gn_pop": 1772,
+   "dist_km": 20.6,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    34.216667,
+    74.516667
+   ],
+   "wd_p17": [
+    "IN"
+   ],
+   "gn_cc": "IN",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": true,
+   "sitelinks": 3,
+   "enwiki": "https://en.wikipedia.org/wiki/Hamre,_Jammu_and_Kashmir"
+  },
+  "evidence": {
+   "qid": "Q16896487",
+   "current_p625": [
+    [
+     34.13,
+     74.31,
+     0.10852276557331,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Hamre, Jammu and Kashmir",
+    "lat": 34.13,
+    "lon": 74.31
+   },
+   "nominatim": [
+    {
+     "name": "Hamre, Srinagar Baramulla National Highway, Tapper, Sopore, Baramulla, Jammu and Kashmir, 193202, India",
+     "lat": 34.2225591,
+     "lon": 74.5121644,
+     "type": "railway"
+    },
+    {
+     "name": "Hamre Pattan, Pattan, Baramulla, Jammu and Kashmir, India",
+     "lat": 34.2117898,
+     "lon": 74.5114815,
+     "type": "residential"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     20.6
+    ]
+   ],
+   "nom_d": [
+    [
+     21.3,
+     1.3
+    ],
+    [
+     20.6,
+     0.1
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q3413072",
+   "geonameid": "6047861",
+   "label": "Laflèche",
+   "gn_name": "Laflèche",
+   "name_sim": 1.0,
+   "wd_lat": 45.294722222,
+   "wd_lon": -73.280833333,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/q3413072-FE875CE0-5AED-40DA-8017-B4FD21D591BB",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     45.294722222,
+     -73.280833333,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 45.50008,
+   "gn_lon": -73.46587,
+   "gn_fcode": "PPL",
+   "gn_pop": 17499,
+   "dist_km": 27.0,
+   "cls": "decimal_shift",
+   "subclass": "dms_as_decimal",
+   "fix": [
+    45.491204,
+    -73.468056
+   ],
+   "wd_p17": [
+    "CA"
+   ],
+   "gn_cc": "CA",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 2,
+   "enwiki": "https://en.wikipedia.org/wiki/Lafl%C3%A8che,_Quebec"
+  },
+  "evidence": {
+   "qid": "Q3413072",
+   "current_p625": [
+    [
+     45.29472222222222,
+     -73.28083333333333,
+     0.0002777777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "en",
+    "title": "Laflèche, Quebec",
+    "lat": 45.496,
+    "lon": -73.475
+   },
+   "nominatim": [
+    {
+     "name": "Laflèche, Wood River No. 74, Saskatchewan, S0H 2K0, Canada",
+     "lat": 49.7036348,
+     "lon": -106.57474,
+     "type": "town"
+    }
+   ],
+   "wiki_d": [
+    [
+     27.0,
+     0.8
+    ]
+   ],
+   "nom_d": [
+    [
+     2527.0,
+     2504.7
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q33424667",
+   "geonameid": "6254842",
+   "label": "Besisahar",
+   "gn_name": "Besisahar",
+   "name_sim": 1.0,
+   "wd_lat": 28.234166666,
+   "wd_lon": 82.412777777,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q33424667-DF3DF4FB-0003-483F-B73E-D9E5F7832206",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     28.234166666,
+     82.412777777,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 28.23111,
+   "gn_lon": 84.3775,
+   "gn_fcode": "PPL",
+   "gn_pop": 5427,
+   "dist_km": 192.5,
+   "cls": "digit_typo",
+   "subclass": null,
+   "fix": [
+    28.234167,
+    84.412778
+   ],
+   "wd_p17": [
+    "NP"
+   ],
+   "gn_cc": "NP",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 1,
+   "enwiki": null
+  },
+  "evidence": {
+   "qid": "Q33424667",
+   "current_p625": [
+    [
+     28.234166666667,
+     82.412777777778,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "ceb",
+    "title": "Besisahar",
+    "lat": 28.23417,
+    "lon": 82.41278
+   },
+   "nominatim": [
+    {
+     "name": "Besisahar, Besishahar, लमजुङ, गण्डकी प्रदेश, 33600, नेपाल",
+     "lat": 28.231316,
+     "lon": 84.376144,
+     "type": "town"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     192.5
+    ]
+   ],
+   "nom_d": [
+    [
+     192.3,
+     0.1
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q6095019",
+   "geonameid": "3930761",
+   "label": "Quinocay",
+   "gn_name": "Quinocay",
+   "name_sim": 1.0,
+   "wd_lat": -11.36235,
+   "wd_lon": -76.22668333,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q6095019-339EDB3E-4522-4A00-9704-AE3CA023AE6D",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     -11.36235,
+     -76.22668333,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": -12.36667,
+   "gn_lon": -76.23333,
+   "gn_fcode": "PPLA3",
+   "gn_pop": 227,
+   "dist_km": 111.7,
+   "cls": "digit_typo",
+   "subclass": null,
+   "fix": [
+    -12.36235,
+    -76.226683
+   ],
+   "wd_p17": [
+    "PE"
+   ],
+   "gn_cc": "PE",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 1,
+   "enwiki": null
+  },
+  "evidence": {
+   "qid": "Q6095019",
+   "current_p625": [
+    [
+     -11.36235,
+     -76.22668333,
+     1e-05,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "es",
+    "title": "Quinocay",
+    "lat": -11.36235,
+    "lon": -76.22668333
+   },
+   "nominatim": [
+    {
+     "name": "Quinocay, Yauyos, Lima, Perú",
+     "lat": -12.3407056,
+     "lon": -76.2801757,
+     "type": "city"
+    },
+    {
+     "name": "Quinocay, San José de Ushua, Páucar del Sara Sara, Ayacucho, Perú",
+     "lat": -15.2079876,
+     "lon": -73.2189645,
+     "type": "hamlet"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     111.7
+    ]
+   ],
+   "nom_d": [
+    [
+     108.9,
+     5.9
+    ],
+    [
+     537.4,
+     453.6
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q37955305",
+   "geonameid": "473535",
+   "label": "Vinogradovo",
+   "gn_name": "Vinogradovo",
+   "name_sim": 1.0,
+   "wd_lat": 56.933333333,
+   "wd_lon": 37.55,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q37955305-86E31033-A4EA-44BE-9BAE-E47BE8017210",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     56.933333333,
+     37.55,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": 55.94668,
+   "gn_lon": 37.5384,
+   "gn_fcode": "PPL",
+   "gn_pop": 9600,
+   "dist_km": 109.7,
+   "cls": "digit_typo",
+   "subclass": null,
+   "fix": [
+    55.933333,
+    37.55
+   ],
+   "wd_p17": [
+    "RU"
+   ],
+   "gn_cc": "RU",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 1,
+   "enwiki": null
+  },
+  "evidence": {
+   "qid": "Q37955305",
+   "current_p625": [
+    [
+     56.933333333333,
+     37.55,
+     0.00027777777777778,
+     "normal"
+    ]
+   ],
+   "wiki": {
+    "lang": "ceb",
+    "title": "Vinogradovo (lungsod sa Rusya, Moscow Oblast, lat 56,93, long 37,55)",
+    "lat": 56.93333,
+    "lon": 37.55
+   },
+   "nominatim": [
+    {
+     "name": "Виноградово, городской округ Мытищи, Московская область, Центральный федеральный округ, Россия",
+     "lat": 55.9459803,
+     "lon": 37.5385192,
+     "type": "hamlet"
+    },
+    {
+     "name": "Виноградово, городской округ Воскресенск, Московская область, Центральный федеральный округ, 140230, Россия",
+     "lat": 55.4253188,
+     "lon": 38.5479898,
+     "type": "village"
+    },
+    {
+     "name": "Виноградово, улица Ленина, Виноградово, городской округ Воскресенск, Московская область, Центральный федеральный округ, 140230, Россия",
+     "lat": 55.4267317,
+     "lon": 38.5613414,
+     "type": "railway"
+    }
+   ],
+   "wiki_d": [
+    [
+     0.0,
+     109.7
+    ]
+   ],
+   "nom_d": [
+    [
+     109.8,
+     0.1
+    ],
+    [
+     178.7,
+     85.8
+    ],
+    [
+     178.8,
+     86.3
+    ]
+   ]
+  }
+ },
+ {
+  "case": {
+   "qid": "Q137499295",
+   "geonameid": "1624219",
+   "label": "Port of Tembilahan",
+   "gn_name": "Tembilahan",
+   "name_sim": 0.769,
+   "wd_lat": 0.3296598,
+   "wd_lon": 103.1549323,
+   "wd_rank": "NormalRank",
+   "wd_statement": "http://www.wikidata.org/entity/statement/Q137499295-516ec331-498e-d9ba-6257-ef42c18a9f05",
+   "n_p625": 1,
+   "all_p625": [
+    [
+     0.3296598,
+     103.1549323,
+     "NormalRank"
+    ]
+   ],
+   "gn_lat": -0.3227,
+   "gn_lon": 103.1603,
+   "gn_fcode": "PPLA2",
+   "gn_pop": 0,
+   "dist_km": 72.5,
+   "cls": "sign_flip_lat",
+   "subclass": null,
+   "fix": [
+    -0.32966,
+    103.154932
+   ],
+   "wd_p17": [
+    "ID"
+   ],
+   "gn_cc": "ID",
+   "country_mismatch": false,
+   "wd_km_outside_p17": 0.0,
+   "gn_km_outside_p17": 0.0,
+   "wd_outside_p17": false,
+   "gn_inside_p17": true,
+   "high_confidence": false,
+   "possible_wrong_geonames_link": false,
+   "sitelinks": 1,
+   "enwiki": null
+  },
+  "evidence": {
+   "qid": "Q137499295",
+   "current_p625": [
+    [
+     0.3296598,
+     103.1549323,
+     1e-07,
+     "normal"
+    ]
+   ],
+   "wiki": null,
+   "nominatim": [
+    {
+     "name": "Tembilahan, Indragiri Hilir, Riau, Indonesia",
+     "lat": -0.321442,
+     "lon": 103.1617457,
+     "type": "city"
+    }
+   ],
+   "wiki_d": [],
+   "nom_d": [
+    [
+     72.4,
+     0.2
+    ]
+   ]
+  }
+ }
+]

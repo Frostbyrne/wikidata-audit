@@ -1,0 +1,19 @@
+P297 288 286 0
+P298 284 282 0
+P299 277 278 0
+P300 5768 5463 0
+HTTP 502 wait 5
+P220 8521 8546 0
+P498 324 296 0
+P131 5554
+ctry 261
+langtypes 92
+alltypes 119
+P297 alltypes 118
+P298 alltypes 126
+P299 alltypes 125
+P300 alltypes 576
+P498 alltypes 46
+enmul 9043
+all 5452
+DONE 0

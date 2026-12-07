@@ -1,0 +1,96 @@
+/* QuickStatements commands from the Wikidata factual audit (github.com/Frostbyrne/wikidata-audit) (codes vs official registries), generated 2026-12-07 */
+/* SUGGESTIONS FOR HUMAN REVIEW ONLY. Nothing here has been applied to Wikidata. Check each line before running it. */
+/* Syntax: QuickStatements V1 (tab-separated). Commands add a P582 (end time) qualifier and a reference to an EXISTING statement with the same item, property and value. */
+/* That end-time convention is what Wikidata already uses for 309 retired ISO 639-3 values and 378 withdrawn ISO 3166-2 values (normal rank + P582). */
+/* Classes included, hand-verified precision 100%: retired_639_3_code_active (8/8), superseded_code_alongside_current_code (4/4), withdrawn_code_on_existing_entity (6/6). */
+/* Sources: SIL iso-639-3_Retirements.tab (Effective column = P582); for ISO 3166-2, the ISO OBP change date as given in the Wikipedia ISO 3166-2 change logs, with deletion confirmed by iso-codes release history. */
+/* Lines with no reliable change date are left out and listed in results.json. No successor P220 codes are added: every change/duplicate successor already sits on another item (possible duplicate items), and adding merge/split successors would create duplicates. */
+
+/* ---- ISO 639-3 (P220): retired codes still at normal rank without an end time ---- */
+Q7333135	P220	"rie"	P582	+2017-01-31T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/rie"	S813	+2026-12-07T00:00:00Z/11	/* Rien: rie retired 2017-01-31 (non-existent) */
+Q12635887	P220	"lmz"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/lmz"	S813	+2026-12-07T00:00:00Z/11	/* Lumbee: lmz retired 2020-01-23 (non-existent) */
+Q22303263	P220	"mrd"	P582	+2026-07-15T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/mrd"	S813	+2026-12-07T00:00:00Z/11	/* Western Magar: mrd retired 2026-07-15 (merge; successor(s) per SIL: mgp) */
+Q12636991	P220	"myi"	P582	+2019-01-25T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/myi"	S813	+2026-12-07T00:00:00Z/11	/* Mina: myi retired 2019-01-25 (non-existent) */
+Q12953884	P220	"snh"	P582	+2017-01-31T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/snh"	S813	+2026-12-07T00:00:00Z/11	/* Shinabo: snh retired 2017-01-31 (non-existent) */
+Q6373349	P220	"xrq"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/xrq"	S813	+2026-12-07T00:00:00Z/11	/* Karranga: xrq retired 2020-01-23 (merge; successor(s) per SIL: dmw) */
+Q23009966	P220	"lba"	P582	+2019-01-25T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/lba"	S813	+2026-12-07T00:00:00Z/11	/* Lui: lba retired 2019-01-25 (non-existent) */
+Q56323	P220	"gmo"	P582	+2009-01-16T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/gmo"	S813	+2026-12-07T00:00:00Z/11	/* Gamo-Gofa-Dawro: gmo retired 2009-01-16 (split; successor(s) per SIL: gmv,gof,dwr) */
+Q5069473	P220	"cdg"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/cdg"	S813	+2026-12-07T00:00:00Z/11	/* Chamari: cdg retired 2020-01-23 (non-existent) */
+Q12952462	P220	"ggo"	P582	+2016-01-15T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/ggo"	S813	+2026-12-07T00:00:00Z/11	/* Southern Gondi: ggo retired 2016-01-15 (split; successor(s) per SIL: esg,wsg) */
+Q5285033	P220	"dit"	P582	+2019-01-25T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/dit"	S813	+2026-12-07T00:00:00Z/11	/* Dhirari: dit retired 2019-01-25 (merge; successor(s) per SIL: dif) */
+Q25559605	P220	"cti"	P582	+2009-01-16T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/cti"	S813	+2026-12-07T00:00:00Z/11	/* Tila Chol: cti retired 2009-01-16 (merge; successor(s) per SIL: ctu) */
+Q12953887	P220	"skk"	P582	+2017-01-31T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/skk"	S813	+2026-12-07T00:00:00Z/11	/* Sok: skk retired 2017-01-31 (merge; successor(s) per SIL: oyb) */
+Q12953622	P220	"kgd"	P582	+2017-01-31T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/kgd"	S813	+2026-12-07T00:00:00Z/11	/* Kataang: kgd retired 2017-01-31 (split; successor(s) per SIL: ncq,sct) */
+Q34875	P220	"bgm"	P582	+2016-01-15T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/bgm"	S813	+2026-12-07T00:00:00Z/11	/* Baga Mboteni: bgm retired 2016-01-15 (duplicate; successor(s) per SIL: bcg) */
+Q6967931	P220	"nts"	P582	+2016-01-15T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/nts"	S813	+2026-12-07T00:00:00Z/11	/* Natagaimas: nts retired 2016-01-15 (merge; successor(s) per SIL: pij) */
+Q12953908	P220	"tbb"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/tbb"	S813	+2026-12-07T00:00:00Z/11	/* Tapeba: tbb retired 2020-01-23 (non-existent) */
+Q3529155	P220	"tdu"	P582	+2016-01-15T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/tdu"	S813	+2026-12-07T00:00:00Z/11	/* Tempasuk Dusun: tdu retired 2016-01-15 (merge; successor(s) per SIL: dtp) */
+Q65455875	P220	"ekc"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/ekc"	S813	+2026-12-07T00:00:00Z/11	/* Eastern Karnic: ekc retired 2020-01-23 (non-existent) */
+Q33813	P220	"blu"	P582	+2008-01-14T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/blu"	S813	+2026-12-07T00:00:00Z/11	/* Miao: blu retired 2008-01-14 (split; successor(s) per SIL: hnj,cqd,hrm,sfm) */
+Q5054242	P220	"cca"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/cca"	S813	+2026-12-07T00:00:00Z/11	/* Cauca: cca retired 2020-01-23 (non-existent) */
+Q27921409	P220	"llo"	P582	+2019-01-25T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/llo"	S813	+2026-12-07T00:00:00Z/11	/* Khlor: llo retired 2019-01-25 (duplicate; successor(s) per SIL: ngt) */
+Q6754745	P220	"myd"	P582	+2019-01-25T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/myd"	S813	+2026-12-07T00:00:00Z/11	/* Maramba: myd retired 2019-01-25 (merge; successor(s) per SIL: aog) */
+Q3915345	P220	"nns"	P582	+2019-01-25T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/nns"	S813	+2026-12-07T00:00:00Z/11	/* Ningye: nns retired 2019-01-25 (merge; successor(s) per SIL: nbr) */
+Q4906894	P220	"kjf"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/kjf"	S813	+2026-12-07T00:00:00Z/11	/* Iranian Khalaj: kjf retired 2020-01-23 (non-existent) */
+Q85516014	P220	"aiz"	P582	+2008-01-14T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/aiz"	S813	+2026-12-07T00:00:00Z/11	/* Aari-Gayil: aiz retired 2008-01-14 (split; successor(s) per SIL: aiw,gyl) */
+Q7969260	P220	"wre"	P582	+2008-01-14T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/wre"	S813	+2026-12-07T00:00:00Z/11	/* Ware: wre retired 2008-01-14 (non-existent) */
+Q12633372	P220	"cnm"	P582	+2009-01-16T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/cnm"	S813	+2026-12-07T00:00:00Z/11	/* Ixtatán Chuj: cnm retired 2009-01-16 (merge; successor(s) per SIL: cac) */
+Q13548133	P220	"dgu"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/dgu"	S813	+2026-12-07T00:00:00Z/11	/* Degaru: dgu retired 2020-01-23 (non-existent) */
+Q3913943	P220	"zir"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/zir"	S813	+2026-12-07T00:00:00Z/11	/* Ziriya: zir retired 2020-01-23 (duplicate; successor(s) per SIL: scv) */
+Q3307195	P220	"kzj"	P582	+2016-01-15T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/kzj"	S813	+2026-12-07T00:00:00Z/11	/* Coastal Kadazan: kzj retired 2016-01-15 (merge; successor(s) per SIL: dtp) */
+Q6965452	P220	"nxu"	P582	+2020-01-23T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/nxu"	S813	+2026-12-07T00:00:00Z/11	/* Narau: nxu retired 2020-01-23 (merge; successor(s) per SIL: bpp) */
+Q3192219	P220	"tne"	P582	+2016-01-15T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/tne"	S813	+2026-12-07T00:00:00Z/11	/* Tinoc Kallahan: tne retired 2016-01-15 (merge; successor(s) per SIL: kak) */
+Q22074616	P220	"shl"	P582	+2026-07-15T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/shl"	S813	+2026-12-07T00:00:00Z/11	/* Shendu: shl retired 2026-07-15 (duplicate; successor(s) per SIL: mrh) */
+Q18642280	P220	"ktr"	P582	+2016-01-15T00:00:00Z/11	S854	"https://iso639-3.sil.org/code/ktr"	S813	+2026-12-07T00:00:00Z/11	/* Kota Marudu Tinagas: ktr retired 2016-01-15 (merge; successor(s) per SIL: dtp) */
+
+/* ---- ISO 3166-2 (P300): codes deleted or changed by ISO, still at normal/preferred rank without an end time ---- */
+Q108037	P300	"LV-VMR"	P582	+2021-11-25T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:LV"	S813	+2026-12-07T00:00:00Z/11	/* Valmiera: LV-VMR deleted/changed by ISO 2021-11-25 */
+Q2157550	P300	"CZ-114"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 14: CZ-114 deleted/changed by ISO 2018-11-26 NOTE: statement is PREFERRED rank, so review its rank too */
+Q13361279	P300	"CZ-118"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 18: CZ-118 deleted/changed by ISO 2018-11-26 */
+Q13365870	P300	"MA-MMN"	P582	+2018-04-20T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MA"	S813	+2026-12-07T00:00:00Z/11	/* Marrakech-Menara: MA-MMN deleted/changed by ISO 2018-04-20 */
+Q13365871	P300	"MA-MMD"	P582	+2018-04-20T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MA"	S813	+2026-12-07T00:00:00Z/11	/* Marrakech-Medina: MA-MMD deleted/changed by ISO 2018-04-20 */
+Q13365881	P300	"MV-NC"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MV"	S813	+2026-12-07T00:00:00Z/11	/* North Central Province: MV-NC deleted/changed by ISO 2018-11-26 */
+Q13365882	P300	"MV-NO"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MV"	S813	+2026-12-07T00:00:00Z/11	/* North Province: MV-NO deleted/changed by ISO 2018-11-26 */
+Q485088	P300	"KZ-SEV"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* North Kazakhstan Region: KZ-SEV deleted/changed by ISO 2022-11-29 (current: KZ-59) */
+Q485322	P300	"KZ-KZY"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Kyzylorda Region: KZ-KZY deleted/changed by ISO 2022-11-29 (current: KZ-43) */
+Q485429	P300	"KZ-KAR"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Karaganda Region: KZ-KAR deleted/changed by ISO 2022-11-29 (current: KZ-35) */
+Q485496	P300	"KZ-SHY"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Shymkent: KZ-SHY deleted/changed by ISO 2022-11-29 (current: KZ-79) */
+Q485605	P300	"KZ-KUS"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Kostanay Region: KZ-KUS deleted/changed by ISO 2022-11-29 (current: KZ-39) */
+Q486007	P300	"KZ-ZAP"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* West Kazakhstan Region: KZ-ZAP deleted/changed by ISO 2022-11-29 (current: KZ-27) */
+Q486144	P300	"KZ-PAV"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Pavlodar Region: KZ-PAV deleted/changed by ISO 2022-11-29 (current: KZ-55) */
+Q2001785	P300	"MK-57"	P582	+2015-11-27T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MK"	S813	+2026-12-07T00:00:00Z/11	/* Oslomej Municipality: MK-57 deleted/changed by ISO 2015-11-27 */
+Q23115	P300	"GB-NTH"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:GB"	S813	+2026-12-07T00:00:00Z/11	/* Northamptonshire: GB-NTH deleted/changed by ISO 2022-11-29 */
+Q54452	P300	"MK-47"	P582	+2020-03-02T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MK"	S813	+2026-12-07T00:00:00Z/11	/* Kumanovo: MK-47 deleted/changed by ISO 2020-03-02 */
+Q427658	P300	"KZ-ATY"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Atyrau Region: KZ-ATY deleted/changed by ISO 2022-11-29 (current: KZ-23) */
+Q1232324	P300	"IS-DJU"	P582	+2021-11-25T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:IS"	S813	+2026-12-07T00:00:00Z/11	/* Djúpivogur: IS-DJU deleted/changed by ISO 2021-11-25 */
+Q1245720	P300	"GR-A1"	P582	+2016-11-15T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:GR"	S813	+2026-12-07T00:00:00Z/11	/* Attica Prefecture: GR-A1 deleted/changed by ISO 2016-11-15 */
+Q5061718	P300	"MV-CE"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MV"	S813	+2026-12-07T00:00:00Z/11	/* Central Province: MV-CE deleted/changed by ISO 2018-11-26 */
+Q238931	P300	"KZ-MAN"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Mangystau Region: KZ-MAN deleted/changed by ISO 2022-11-29 (current: KZ-47) */
+Q191120	P300	"LV-JKB"	P582	+2021-11-25T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:LV"	S813	+2026-12-07T00:00:00Z/11	/* Jēkabpils: LV-JKB deleted/changed by ISO 2021-11-25 */
+Q2071681	P300	"CZ-108"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 8: CZ-108 deleted/changed by ISO 2018-11-26 */
+Q1490045	P300	"CZ-107"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 7: CZ-107 deleted/changed by ISO 2018-11-26 */
+Q1520	P300	"KZ-AST"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Astana: KZ-AST deleted/changed by ISO 2022-11-29 (current: KZ-71) */
+Q186466	P300	"KZ-ALM"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Almaty Region: KZ-ALM deleted/changed by ISO 2022-11-29 (current: KZ-19) */
+Q1063649	P300	"GR-14"	P582	+2016-11-15T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:GR"	S813	+2026-12-07T00:00:00Z/11	/* Elis Regional Unit: GR-14 deleted/changed by ISO 2016-11-15 */
+Q2444636	P300	"CZ-102"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 2: CZ-102 deleted/changed by ISO 2018-11-26 */
+Q2444921	P300	"CZ-110"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 10: CZ-110 deleted/changed by ISO 2018-11-26 NOTE: statement is PREFERRED rank, so review its rank too */
+Q2467285	P300	"CZ-121"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Újezd nad Lesy: CZ-121 deleted/changed by ISO 2018-11-26 */
+Q2598899	P300	"CZ-103"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 3: CZ-103 deleted/changed by ISO 2018-11-26 */
+Q2667290	P300	"CZ-106"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 6: CZ-106 deleted/changed by ISO 2018-11-26 */
+Q2686587	P300	"CZ-104"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 4: CZ-104 deleted/changed by ISO 2018-11-26 */
+Q3490557	P300	"CZ-122"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 22: CZ-122 deleted/changed by ISO 2018-11-26 */
+Q3490834	P300	"CZ-115"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 15: CZ-115 deleted/changed by ISO 2018-11-26 NOTE: statement is PREFERRED rank, so review its rank too */
+Q3490843	P300	"CZ-112"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 12: CZ-112 deleted/changed by ISO 2018-11-26 NOTE: statement is PREFERRED rank, so review its rank too */
+Q3490864	P300	"CZ-111"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 11: CZ-111 deleted/changed by ISO 2018-11-26 NOTE: statement is PREFERRED rank, so review its rank too */
+Q3498074	P300	"CZ-117"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 17: CZ-117 deleted/changed by ISO 2018-11-26 */
+Q577602	P300	"CZ-105"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 5: CZ-105 deleted/changed by ISO 2018-11-26 */
+Q486657	P300	"KZ-ZHA"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Jambyl Region: KZ-ZHA deleted/changed by ISO 2022-11-29 (current: KZ-31) */
+Q2743565	P300	"CZ-113"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 13: CZ-113 deleted/changed by ISO 2018-11-26 NOTE: statement is PREFERRED rank, so review its rank too */
+Q2750534	P300	"CZ-109"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 9: CZ-109 deleted/changed by ISO 2018-11-26 */
+Q7898827	P300	"MV-UN"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MV"	S813	+2026-12-07T00:00:00Z/11	/* Upper North Province: MV-UN deleted/changed by ISO 2018-11-26 */
+Q7898928	P300	"MV-US"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MV"	S813	+2026-12-07T00:00:00Z/11	/* Upper South Province: MV-US deleted/changed by ISO 2018-11-26 */
+Q815330	P300	"KZ-YUZ"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* Turkistan Region: KZ-YUZ deleted/changed by ISO 2022-11-29 (current: KZ-61) */
+Q36156	P300	"KZ-VOS"	P582	+2022-11-29T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:KZ"	S813	+2026-12-07T00:00:00Z/11	/* East Kazakhstan Region: KZ-VOS deleted/changed by ISO 2022-11-29 (current: KZ-63) */
+Q7566772	P300	"MV-SC"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MV"	S813	+2026-12-07T00:00:00Z/11	/* South Central Province: MV-SC deleted/changed by ISO 2018-11-26 */
+Q7568276	P300	"MV-SU"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:MV"	S813	+2026-12-07T00:00:00Z/11	/* South Province: MV-SU deleted/changed by ISO 2018-11-26 */
+Q973974	P300	"CZ-101"	P582	+2018-11-26T00:00:00Z/11	S854	"https://www.iso.org/obp/ui/#iso:code:3166:CZ"	S813	+2026-12-07T00:00:00Z/11	/* Prague 1: CZ-101 deleted/changed by ISO 2018-11-26 */
