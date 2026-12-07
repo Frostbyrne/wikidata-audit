@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these audit results or fix lists, please cite them as below."
+title: "Wikidata factual audit: ISO codes vs official registries and coordinates vs GeoNames"
+type: dataset
+authors:
+  - family-names: Byrne
+    given-names: James
+doi: "10.5281/zenodo.24943386"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24943386"
+    description: "Concept DOI (all versions), Zenodo"
+repository-code: "https://github.com/Frostbyrne/wikidata-audit"
+license: MIT
+date-released: 2026-12-07
+keywords: [Wikidata, data quality, ISO 3166, ISO 639-3, ISO 4217, GeoNames, coordinates, knowledge graph]

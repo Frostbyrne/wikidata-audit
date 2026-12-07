@@ -1,5 +1,7 @@
 # Wikidata factual audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943386.svg)](https://doi.org/10.5281/zenodo.24943386)
+
 Wikidata feeds search engines, voice assistants and LLMs. Its constraint-violation reports catch values with the wrong *format*. This audit looks for the errors those reports can't see: well-formed values that are factually wrong, outdated, or attached to the wrong item. Every claim was checked against authoritative open sources, and a sample was hand-verified against a further independent source. Reviewable fix batches are included. **No edits were made to Wikidata.**
 
 ## 1. Standard codes vs their official registries ([`codes/`](codes))
@@ -63,3 +65,7 @@ They are suggestions for human review. Delete the comment header lines before pa
 Queries went to the Wikidata Query Service one at a time, at least one second apart, cached, and identified by this repository's URL.
 
 Data: GeoNames (CC BY 4.0), Natural Earth (public domain), SIL ISO 639-3 tables, iso-codes (LGPL), SIX ISO 4217 lists. Wikidata content is CC0. Code: MIT.
+
+## Citation
+
+Byrne, J. (2026). *Wikidata factual audit: ISO codes vs official registries and coordinates vs GeoNames*. Zenodo. [doi:10.5281/zenodo.24943386](https://doi.org/10.5281/zenodo.24943386). See [`CITATION.cff`](CITATION.cff).
